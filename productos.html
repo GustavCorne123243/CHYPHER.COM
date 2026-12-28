@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 
 <head>
@@ -849,7 +849,7 @@
 
         /* Col 1: Tarjeta Newsletter superpuesta -75px */
         .footer-newsletter-card {
-            margin-top: -75px;
+            margin-top: 0;
             background-color: var(--color-light-gray);
             border-radius: 0 30px 0 0;
             padding: 28px 22px 30px;
@@ -1723,10 +1723,21 @@
             padding-top: 12px;
             margin-bottom: 8px;
         }
+                .brand-logo-img {
+            height: 54px;
+            width: auto;
+            max-width: 140px;
+            object-fit: contain;
+            background: #ffffff;
+            padding: 4px 8px;
+            border: none;
+        }
         .prod-brands {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            align-items: center;
+            justify-items: center;
             margin-bottom: 18px;
         }
         .brand-pill {
@@ -1796,9 +1807,11 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">SKF</span>
-                            <span class="brand-pill">TIMKEN</span>
-                            <span class="brand-pill">NTN</span>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/skf.png" class="brand-logo-img" alt="SKF"></a>
+                            <a href="https://www.timken.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/timken.png" class="brand-logo-img" alt="TIMKEN"></a>
+                            <a href="https://www.ntnglobal.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/ntn.png" class="brand-logo-img" alt="NTN"></a>
+                            <a href="https://www.endurobearings.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/enduro.png" class="brand-logo-img" alt="Enduro Bearings"></a>
+                            <a href="https://www.nsk.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/nsk.png" class="brand-logo-img" alt="NSK"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Rodamientos%20Industriales" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1822,9 +1835,9 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">Garlock</span>
-                            <span class="brand-pill">CRI</span>
-                            <span class="brand-pill">CR Seals</span>
+                            <a href="https://www.garlock.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/garlock.png" class="brand-logo-img" alt="Garlock"></a>
+                            <a href="https://www.cripumps.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/cri.png" class="brand-logo-img" alt="CRI"></a>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/cr-seals.png" class="brand-logo-img" alt="CR Seals"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Sistemas%20de%20Sellado" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1846,12 +1859,12 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">SKF</span>
-                            <span class="brand-pill">Tsubaki</span>
-                            <span class="brand-pill">Diamond Drives</span>
-                            <span class="brand-pill">Sapphire</span>
-                            <span class="brand-pill">Challenge</span>
-                            <span class="brand-pill">Martin</span>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/skf.png" class="brand-logo-img" alt="SKF"></a>
+                            <a href="https://www.ustsubaki.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/tsubaki.png" class="brand-logo-img" alt="Tsubaki"></a>
+                            <a href="https://www.diamondchain.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/diamond-drives.png" class="brand-logo-img" alt="Diamond Drives"></a>
+                            <a href="https://www.sapphirechain.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/sapphire.png" class="brand-logo-img" alt="Sapphire"></a>
+                            <a href="https://www.challengept.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/challenge.png" class="brand-logo-img" alt="Challenge"></a>
+                            <a href="https://www.martinsprocket.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/martin.png" class="brand-logo-img" alt="Martin"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Cadenas%20y%20Pi%C3%B1ones" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1873,12 +1886,12 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">SKF</span>
-                            <span class="brand-pill">Gates</span>
-                            <span class="brand-pill">Dodge</span>
-                            <span class="brand-pill">Timken Belts</span>
-                            <span class="brand-pill">Martin</span>
-                            <span class="brand-pill">Optibelt</span>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/skf.png" class="brand-logo-img" alt="SKF"></a>
+                            <a href="https://www.gates.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/gates.png" class="brand-logo-img" alt="Gates"></a>
+                            <a href="https://www.dodgeindustrial.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/dodge.png" class="brand-logo-img" alt="Dodge"></a>
+                            <a href="https://www.timkenbelts.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/timken-belts.png" class="brand-logo-img" alt="Timken Belts"></a>
+                            <a href="https://www.martinsprocket.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/martin.png" class="brand-logo-img" alt="Martin"></a>
+                            <a href="https://www.optibelt.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/optibelt.png" class="brand-logo-img" alt="Optibelt"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Correas%20y%20Poleas" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1900,12 +1913,12 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">SKF</span>
-                            <span class="brand-pill">Dodge</span>
-                            <span class="brand-pill">KTR</span>
-                            <span class="brand-pill">Lovejoy</span>
-                            <span class="brand-pill">Martin</span>
-                            <span class="brand-pill">TB Wood's</span>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/skf.png" class="brand-logo-img" alt="SKF"></a>
+                            <a href="https://www.dodgeindustrial.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/dodge.png" class="brand-logo-img" alt="Dodge"></a>
+                            <a href="https://www.ktr.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/ktr.png" class="brand-logo-img" alt="KTR"></a>
+                            <a href="https://www.lovejoy-inc.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/lovejoy.png" class="brand-logo-img" alt="Lovejoy"></a>
+                            <a href="https://www.martinsprocket.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/martin.png" class="brand-logo-img" alt="Martin"></a>
+                            <a href="https://www.tbwoods.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/tb-woods.png" class="brand-logo-img" alt="TB Woods"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Acoples%20Mec%C3%A1nicos" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1929,10 +1942,9 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">SKF</span>
-                            <span class="brand-pill">Bega</span>
-                            <span class="brand-pill">DeWalt</span>
-                            <span class="brand-pill">Milwaukee</span>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/skf.png" class="brand-logo-img" alt="SKF"></a>
+                            <a href="https://www.dewalt.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/dewalt.png" class="brand-logo-img" alt="DeWalt"></a>
+                            <a href="https://www.milwaukeetool.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/milwaukee.png" class="brand-logo-img" alt="Milwaukee"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Herramientas%20Industriales" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1954,10 +1966,10 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">ABB</span>
-                            <span class="brand-pill">Siemens</span>
-                            <span class="brand-pill">WEG</span>
-                            <span class="brand-pill">Baldor</span>
+                            <a href="https://global.abb" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/abb.png" class="brand-logo-img" alt="ABB"></a>
+                            <a href="https://www.siemens.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/siemens.png" class="brand-logo-img" alt="Siemens"></a>
+                            <a href="https://www.weg.net" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/weg.png" class="brand-logo-img" alt="WEG"></a>
+                            <a href="https://www.baldor.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/baldor.png" class="brand-logo-img" alt="Baldor"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Motores%20Industriales" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -1979,9 +1991,9 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">ABB</span>
-                            <span class="brand-pill">Siemens</span>
-                            <span class="brand-pill">WEG</span>
+                            <a href="https://global.abb" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/abb.png" class="brand-logo-img" alt="ABB"></a>
+                            <a href="https://www.siemens.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/siemens.png" class="brand-logo-img" alt="Siemens"></a>
+                            <a href="https://www.weg.net" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/weg.png" class="brand-logo-img" alt="WEG"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Variadores%20de%20Frecuencia" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2004,8 +2016,8 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">Siemens</span>
-                            <span class="brand-pill">ABB</span>
+                            <a href="https://www.siemens.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/siemens.png" class="brand-logo-img" alt="Siemens"></a>
+                            <a href="https://global.abb" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/abb.png" class="brand-logo-img" alt="ABB"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Protecciones%20El%C3%A9ctricas" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2027,7 +2039,7 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">Siemens</span>
+                            <a href="https://www.siemens.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/siemens.png" class="brand-logo-img" alt="Siemens"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Automatizaci%C3%B3n%20Industrial" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2050,9 +2062,9 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">Megger</span>
-                            <span class="brand-pill">FLIR</span>
-                            <span class="brand-pill">Extech</span><span class="brand-pill">Fluke</span>
+                            <a href="https://www.megger.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/megger.png" class="brand-logo-img" alt="Megger"></a>
+                            <a href="https://www.flir.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/flir.png" class="brand-logo-img" alt="FLIR"></a>
+                            <a href="https://www.extech.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/extech.png" class="brand-logo-img" alt="Extech"></a><a href="https://www.fluke.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/fluke.png" class="brand-logo-img" alt="Fluke"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Equipos%20de%20Medici%C3%B3n" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2075,10 +2087,10 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">Seepex</span>
-                            <span class="brand-pill">ARO</span>
-                            <span class="brand-pill">Busch</span>
-                            <span class="brand-pill">Sulzer</span>
+                            <a href="https://www.seepex.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/seepex.png" class="brand-logo-img" alt="Seepex"></a>
+                            <a href="https://www.arozone.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/aro.png" class="brand-logo-img" alt="ARO"></a>
+                            <a href="https://www.buschvacuum.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/busch.png" class="brand-logo-img" alt="Busch"></a>
+                            <a href="https://www.sulzer.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/sulzer.png" class="brand-logo-img" alt="Sulzer"></a><a href="https://www.alfalaval.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/alfa-laval.png" class="brand-logo-img" alt="Alfa Laval"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Bombas%20Industriales" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2101,9 +2113,9 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">Spirax Sarco</span>
-                            <span class="brand-pill">Flow-Tek</span>
-                            <span class="brand-pill">Bray</span>
+                            <a href="https://www.spiraxsarco.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/spirax-sarco.png" class="brand-logo-img" alt="Spirax Sarco"></a>
+                            <a href="https://www.bray.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/flow-tek.png" class="brand-logo-img" alt="Flow-Tek"></a>
+                            <a href="https://www.bray.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/bray.png" class="brand-logo-img" alt="Bray"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Sistemas%20de%20Vapor" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2126,8 +2138,8 @@
                         </ul>
                         <div class="prod-brands-label">Marcas</div>
                         <div class="prod-brands">
-                            <span class="brand-pill">SKF</span>
-                            <span class="brand-pill">Petronas</span>
+                            <a href="https://www.skf.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/skf.png" class="brand-logo-img" alt="SKF"></a>
+                            <a href="https://www.klueber.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/kluber.png" class="brand-logo-img" alt="Kluber Lubrication"></a><a href="https://www.pli-petronas.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/petronas.png" class="brand-logo-img" alt="Petronas"></a><a href="https://www.pdvsa.com" target="_blank" rel="noopener noreferrer" style="display:inline-block;"><img src="img/marcas/pdv.png" class="brand-logo-img" alt="PDV"></a>
                         </div>
                         <a href="https://wa.me/593979553920?text=Hola%2C%20deseo%20cotizar%20Lubricaci%C3%B3n%20Industrial" target="_blank" rel="noopener noreferrer" class="prod-cta">Cotizar por WhatsApp</a>
                     </div>
@@ -2161,9 +2173,9 @@
                         Envía tu correo aquí para cotizar y recibir asesoría técnica.
                     </p>
 
-                    <form id="newsletterForm" onsubmit="handleNewsletterSubmit(event)">
+                    <form id="newsletterForm" onsubmit="event.preventDefault();var em=this.querySelector('input[type=email]').value.trim();if(em){window.open('https://wa.me/593979553920?text='+encodeURIComponent('Hola Chypher Industry, deseo cotizar y recibir asesoría técnica. Mi correo es: '+em),'_blank');}">
                         <input type="email" id="nlEmail" name="nl_email" class="footer-nl-input"
-                            placeholder="tu@correo.com" required>
+                            placeholder="correo@gmail.com" required>
 
                         <div class="footer-nl-checks">
                             <label class="footer-nl-check" for="nlTerms">
@@ -2303,11 +2315,11 @@
         <div class="footer-legal-bar">
             <div class="container-1200">
                 <div class="footer-legal-links">
-                    <a href="#colophon">Lorem ipsum dolor</a>
-                    <a href="#colophon">Consectetur adipiscing elit</a>
-                    <a href="#colophon">Sed do eiusmod</a>
-                    <a href="#colophon">Tempor incididunt ut labore et dolore</a>
-                    <a href="#colophon" onclick="resetCookieCard()">Magna aliqua</a>
+                    <a href="#colophon">Política de Privacidad</a>
+                    <a href="#colophon">Términos y Condiciones</a>
+                    <a href="productos.html">Productos</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="#colophon" onclick="resetCookieCard()">© 2026 Chypher Industry</a>
                 </div>
             </div>
         </div>
@@ -2319,27 +2331,9 @@
     </footer>
 
     <!-- ==================== FLOATING WEBCHAT LAUNCHER ==================== -->
-    <div id="webchatPanel" class="webchat-panel">
-        <div class="webchat-header">
-            <span>LOREM IPSUM CHAT</span>
-            <button type="button" class="webchat-close" onclick="toggleWebchat()" aria-label="Cerrar chat">
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
-        <div class="webchat-body">
-            <div class="webchat-bubble">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. ¿Ut enim ad minim veniam?
-            </div>
-        </div>
-        <form class="webchat-input-row" onsubmit="handleChatSend(event)">
-            <input type="text" id="chatMessageInput" name="chat_message" placeholder="Lorem ipsum..." required>
-            <button type="submit" aria-label="Enviar"><i class="fas fa-paper-plane"></i></button>
-        </form>
-    </div>
+    
 
-    <button type="button" class="webchat-launcher" onclick="toggleWebchat()" aria-label="Abrir chat">
-        <i class="fas fa-comment-alt"></i>
-    </button>
+    
 
     <!-- Toast de notificación -->
     <div id="toastBanner" class="toast-banner"></div>
@@ -2459,6 +2453,13 @@
             } catch (err) { }
         });
     </script>
+        <!-- Botón flotante Instagram -->
+    <a href="https://www.instagram.com/chypherindustry/" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram"
+       style="position:fixed;bottom:94px;right:24px;z-index:9999;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);color:#ffffff;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 4px 14px rgba(0,0,0,0.28);transition:transform 0.2s ease,box-shadow 0.2s ease;"
+       onmouseover="this.style.transform='scale(1.08)';this.style.boxShadow='0 6px 20px rgba(0,0,0,0.35)';"
+       onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 4px 14px rgba(0,0,0,0.28)';">
+        <i class="fab fa-instagram"></i>
+    </a>
     <!-- Botón flotante WhatsApp -->
     <a href="https://wa.me/593979553920?text=Hola%20Chypher%20Industry%2C%20deseo%20cotizar%20productos%20industriales" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp"
        style="position:fixed;bottom:24px;right:24px;z-index:9999;width:58px;height:58px;border-radius:50%;background-color:#25D366;color:#ffffff;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 4px 14px rgba(0,0,0,0.28);transition:transform 0.2s ease,box-shadow 0.2s ease;"
